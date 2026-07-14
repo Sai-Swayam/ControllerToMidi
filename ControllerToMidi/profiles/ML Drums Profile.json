@@ -1,0 +1,22 @@
+{
+  "mappings": [
+    { "button": "DPAD_UP", "note": 36, "label": "Kick" },
+    { "button": "DPAD_DOWN", "note": 43, "label": "Floor Tom" },
+    { "button": "DPAD_LEFT", "note": 36, "label": "Kick" },
+    { "button": "DPAD_RIGHT", "note": 38, "label": "Snare" },
+    { "button": "A", "note": 36, "label": "Kick" },
+    { "button": "B", "note": 38, "label": "Snare" },
+    { "button": "X", "note": 42, "label": "Hi-hat" },
+    { "button": "Y", "note": 46, "label": "Open hat" },
+    {"button": "LT", "note": 36, "label": "Kick" }, 
+    {"button": "RT", "note": 42, "label": "Kick" }
+  ],
+  "triggerOn": 215, "triggerOff": 215,
+  "reference": [
+    {"Kick": 36},
+    {"Snare": 38},
+    {"Hi-hat": 42},
+    {"Open hat": 46},
+    {"Floor Tom": 43}
+  ]
+}
